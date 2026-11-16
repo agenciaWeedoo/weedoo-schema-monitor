@@ -1,6 +1,6 @@
 {
   "versao_formato": 1,
-  "data": "2026-11-09",
+  "data": "2026-11-16",
   "gerado_por": "WeedooSEOMonitorBot",
   "weedoo": {
     "paginas": [
@@ -784,29 +784,99 @@
       "nome": "Cannabis & Saúde",
       "home": "https://www.cannabisesaude.com.br/",
       "blog": "https://www.cannabisesaude.com.br/ultimas-noticias/",
-      "paginas_lidas": 0,
-      "paginas_tentadas": 2,
-      "tipos": [],
-      "tem_eeat": false,
+      "paginas_lidas": 5,
+      "paginas_tentadas": 5,
+      "tipos": [
+        "BreadcrumbList",
+        "ImageObject",
+        "NewsArticle",
+        "Organization",
+        "Person",
+        "WebPage",
+        "WebSite"
+      ],
+      "tem_eeat": true,
       "tem_medical_schema": false,
-      "tem_rich_snippets": false,
+      "tem_rich_snippets": true,
       "paginas": [
         {
           "url": "https://www.cannabisesaude.com.br/",
-          "acessivel": false,
-          "bloqueio": "cloudflare",
-          "tipos": [],
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "BreadcrumbList",
+            "ImageObject",
+            "Organization",
+            "WebPage",
+            "WebSite"
+          ],
           "tem_author": false,
-          "tem_publisher": false,
+          "tem_publisher": true,
           "tem_medical_schema": false
         },
         {
           "url": "https://www.cannabisesaude.com.br/ultimas-noticias/",
-          "acessivel": false,
-          "bloqueio": "cloudflare",
-          "tipos": [],
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "BreadcrumbList",
+            "Organization",
+            "WebPage",
+            "WebSite"
+          ],
           "tem_author": false,
-          "tem_publisher": false,
+          "tem_publisher": true,
+          "tem_medical_schema": false
+        },
+        {
+          "url": "https://www.cannabisesaude.com.br/epilepsia-cao-estudo-caso-cbd/",
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "BreadcrumbList",
+            "ImageObject",
+            "NewsArticle",
+            "Organization",
+            "Person",
+            "WebPage",
+            "WebSite"
+          ],
+          "tem_author": true,
+          "tem_publisher": true,
+          "tem_medical_schema": false
+        },
+        {
+          "url": "https://www.cannabisesaude.com.br/expocannabis-brasil-2026-novas-regras-anvisa/",
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "BreadcrumbList",
+            "ImageObject",
+            "NewsArticle",
+            "Organization",
+            "Person",
+            "WebPage",
+            "WebSite"
+          ],
+          "tem_author": true,
+          "tem_publisher": true,
+          "tem_medical_schema": false
+        },
+        {
+          "url": "https://www.cannabisesaude.com.br/thcv-emagrece-entenda-o-que-a-ciencia-nos-ensina/",
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "BreadcrumbList",
+            "ImageObject",
+            "NewsArticle",
+            "Organization",
+            "Person",
+            "WebPage",
+            "WebSite"
+          ],
+          "tem_author": true,
+          "tem_publisher": true,
           "tem_medical_schema": false
         }
       ]
@@ -911,7 +981,6 @@
         "ImageObject",
         "MedicalScholarlyArticle",
         "Person",
-        "WebApplication",
         "WebPage",
         "WebSite"
       ],
@@ -942,41 +1011,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://blog.cannect.life/colunistas/oab-da-medicina-enamed/",
-          "acessivel": true,
-          "bloqueio": null,
-          "tipos": [
-            "Article",
-            "BreadcrumbList",
-            "ImageObject",
-            "MedicalScholarlyArticle",
-            "Person",
-            "WebPage",
-            "WebSite"
-          ],
-          "tem_author": true,
-          "tem_publisher": true,
-          "tem_medical_schema": false
-        },
-        {
-          "url": "https://blog.cannect.life/saude-da-mulher/linha-de-cuidado-saude-da-mulher/",
-          "acessivel": true,
-          "bloqueio": null,
-          "tipos": [
-            "Article",
-            "BreadcrumbList",
-            "ImageObject",
-            "MedicalScholarlyArticle",
-            "Person",
-            "WebPage",
-            "WebSite"
-          ],
-          "tem_author": true,
-          "tem_publisher": true,
-          "tem_medical_schema": false
-        },
-        {
-          "url": "https://blog.cannect.life/emagrecimento-e-metabolismo/medico-nutricionista-para-emagrecer/",
+          "url": "https://blog.cannect.life/emagrecimento-e-metabolismo/efeitos-colaterais-remedio-para-emagrecer/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -986,7 +1021,41 @@
             "ImageObject",
             "MedicalScholarlyArticle",
             "Person",
-            "WebApplication",
+            "WebPage",
+            "WebSite"
+          ],
+          "tem_author": true,
+          "tem_publisher": true,
+          "tem_medical_schema": false
+        },
+        {
+          "url": "https://blog.cannect.life/colunistas/suplementos-no-manejo-obesidade/",
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "Article",
+            "BreadcrumbList",
+            "ImageObject",
+            "MedicalScholarlyArticle",
+            "Person",
+            "WebPage",
+            "WebSite"
+          ],
+          "tem_author": true,
+          "tem_publisher": true,
+          "tem_medical_schema": false
+        },
+        {
+          "url": "https://blog.cannect.life/emagrecimento-e-metabolismo/suplemento-para-emagrecer/",
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "Article",
+            "BreadcrumbList",
+            "FAQPage",
+            "ImageObject",
+            "MedicalScholarlyArticle",
+            "Person",
             "WebPage",
             "WebSite"
           ],
