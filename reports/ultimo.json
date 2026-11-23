@@ -1,6 +1,6 @@
 {
   "versao_formato": 1,
-  "data": "2026-11-16",
+  "data": "2026-11-23",
   "gerado_por": "WeedooSEOMonitorBot",
   "weedoo": {
     "paginas": [
@@ -829,7 +829,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://www.cannabisesaude.com.br/epilepsia-cao-estudo-caso-cbd/",
+          "url": "https://www.cannabisesaude.com.br/cbd-dor-mandibula-dtm/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -846,7 +846,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://www.cannabisesaude.com.br/expocannabis-brasil-2026-novas-regras-anvisa/",
+          "url": "https://www.cannabisesaude.com.br/expocannabis2026/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -863,7 +863,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://www.cannabisesaude.com.br/thcv-emagrece-entenda-o-que-a-ciencia-nos-ensina/",
+          "url": "https://www.cannabisesaude.com.br/colirio-cbd-pressao-ocular/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -1011,25 +1011,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://blog.cannect.life/emagrecimento-e-metabolismo/efeitos-colaterais-remedio-para-emagrecer/",
-          "acessivel": true,
-          "bloqueio": null,
-          "tipos": [
-            "Article",
-            "BreadcrumbList",
-            "FAQPage",
-            "ImageObject",
-            "MedicalScholarlyArticle",
-            "Person",
-            "WebPage",
-            "WebSite"
-          ],
-          "tem_author": true,
-          "tem_publisher": true,
-          "tem_medical_schema": false
-        },
-        {
-          "url": "https://blog.cannect.life/colunistas/suplementos-no-manejo-obesidade/",
+          "url": "https://blog.cannect.life/colunistas/mercado-de-cannabis-medicinal/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -1046,7 +1028,24 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://blog.cannect.life/emagrecimento-e-metabolismo/suplemento-para-emagrecer/",
+          "url": "https://blog.cannect.life/colunistas/canabinoides-menores-e-tdah-revisao-cientifica/",
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "Article",
+            "BreadcrumbList",
+            "ImageObject",
+            "MedicalScholarlyArticle",
+            "Person",
+            "WebPage",
+            "WebSite"
+          ],
+          "tem_author": true,
+          "tem_publisher": true,
+          "tem_medical_schema": false
+        },
+        {
+          "url": "https://blog.cannect.life/central-do-paciente/cannect-aceita-qualquer-receita/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
