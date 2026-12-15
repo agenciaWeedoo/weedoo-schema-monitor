@@ -1,6 +1,6 @@
 {
   "versao_formato": 1,
-  "data": "2026-12-07",
+  "data": "2026-12-15",
   "gerado_por": "WeedooSEOMonitorBot",
   "weedoo": {
     "paginas": [
@@ -829,7 +829,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://www.cannabisesaude.com.br/canabidiol-engorda-ou-emagrece/",
+          "url": "https://www.cannabisesaude.com.br/cbd-e-esquizofrenia-revisao/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -846,7 +846,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://www.cannabisesaude.com.br/canabidiol-em-gotas/",
+          "url": "https://www.cannabisesaude.com.br/cannabis-dor-endometriose/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -863,7 +863,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://www.cannabisesaude.com.br/dezembro-laranja-cannabis-protecao-pele/",
+          "url": "https://www.cannabisesaude.com.br/dose-thc-nivel-dor/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -1010,41 +1010,41 @@
           "tem_medical_schema": false
         },
         {
+          "url": "https://blog.cannect.life/colunistas/cannabis-reduz-uso-de-morfina/",
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "Article",
+            "BreadcrumbList",
+            "ImageObject",
+            "MedicalScholarlyArticle",
+            "Person",
+            "WebPage",
+            "WebSite"
+          ],
+          "tem_author": true,
+          "tem_publisher": true,
+          "tem_medical_schema": false
+        },
+        {
+          "url": "https://blog.cannect.life/colunistas/gestao-de-consultorio/",
+          "acessivel": true,
+          "bloqueio": null,
+          "tipos": [
+            "Article",
+            "BreadcrumbList",
+            "ImageObject",
+            "MedicalScholarlyArticle",
+            "Person",
+            "WebPage",
+            "WebSite"
+          ],
+          "tem_author": true,
+          "tem_publisher": true,
+          "tem_medical_schema": false
+        },
+        {
           "url": "https://blog.cannect.life/colunistas/canabinoides-e-canais-de-sodio-na-dor/",
-          "acessivel": true,
-          "bloqueio": null,
-          "tipos": [
-            "Article",
-            "BreadcrumbList",
-            "ImageObject",
-            "MedicalScholarlyArticle",
-            "Person",
-            "WebPage",
-            "WebSite"
-          ],
-          "tem_author": true,
-          "tem_publisher": true,
-          "tem_medical_schema": false
-        },
-        {
-          "url": "https://blog.cannect.life/cannect-noticias/tirzepatida-manipulada-injetavel-genlab/",
-          "acessivel": true,
-          "bloqueio": null,
-          "tipos": [
-            "Article",
-            "BreadcrumbList",
-            "ImageObject",
-            "MedicalScholarlyArticle",
-            "Person",
-            "WebPage",
-            "WebSite"
-          ],
-          "tem_author": true,
-          "tem_publisher": true,
-          "tem_medical_schema": false
-        },
-        {
-          "url": "https://blog.cannect.life/cannabis-medicinal/sistema-endocanabinoide-e-doencas-respiratorias/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
