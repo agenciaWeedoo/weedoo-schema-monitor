@@ -569,7 +569,6 @@ def gerar_recomendacoes(resultados_weedoo: list[dict], comparacao: list[dict]) -
             url = r["url"]
             titulo = meta.get("titulo") or url.split("/")[-2].replace("-", " ").title()
             descricao = meta.get("descricao") or f"Artigo clínico sobre {condicao.lower()}."
-            data_mod = meta.get("data_modificacao") or date.today().strftime("%Y-%m-%d")
 
             schema = {
                 "@context": "https://schema.org",
@@ -578,8 +577,8 @@ def gerar_recomendacoes(resultados_weedoo: list[dict], comparacao: list[dict]) -
                 "url": url,
                 "description": descricao[:200] if descricao else f"Conteúdo clínico sobre {condicao.lower()}.",
                 "inLanguage": "pt-BR",
-                "lastReviewed": data_mod[:10] if data_mod else date.today().isoformat(),
-                "reviewedBy": AUTOR,
+                # reviewedBy e lastReviewed ficam de fora de propósito: só podem
+                # ser declarados quando um profissional de saúde revisou o texto.
                 "specialty": {
                     "@type": "MedicalSpecialty",
                     "name": especialidade,

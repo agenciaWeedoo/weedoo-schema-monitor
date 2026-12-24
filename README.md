@@ -180,6 +180,7 @@ Quase sempre é o bot que não leu a página, não o site que está sem schema:
 - Blocos com `@graph` são abertos item a item.
 - Nós com o mesmo `@id` são juntados (são o mesmo objeto para o Google).
 - `author`, `publisher` e `reviewedBy` declarados como referência (`{"@id": ...}`) são resolvidos antes da validação.
+- Microdata sem nenhuma propriedade (ex.: o `<body itemscope itemtype="WebPage">` do tema) é ignorada.
 - Itens com vários `@type` (ex.: `Organization` + `ProfessionalService`) contam para todos.
 - `BlogPosting` e `NewsArticle` satisfazem a expectativa de `Article`.
 
@@ -193,7 +194,7 @@ Quase sempre é o bot que não leu a página, não o site que está sem schema:
 | `Person` | name, url, sameAs |
 | `BreadcrumbList` | itemListElement |
 | `FAQPage` | mainEntity |
-| `MedicalWebPage` | name, url, specialty, reviewedBy |
+| `MedicalWebPage` | name, url, specialty (erro); reviewedBy, lastReviewed (aviso — só declarar quando um profissional de saúde revisou o texto) |
 | `HowTo` | name, step |
 | `Physician` | name, url, medicalSpecialty |
 | `VideoObject` | name, description, thumbnailUrl, uploadDate |

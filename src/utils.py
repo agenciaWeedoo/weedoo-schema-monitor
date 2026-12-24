@@ -276,6 +276,18 @@ def obter_tipos_schema(item: dict) -> list[str]:
     return limpos or ["Desconhecido"]
 
 
+# Chaves que o extruct cria a partir do próprio HTML (texto e atributo id do
+# elemento) quando o itemscope não declara nenhum itemprop.
+_CHAVES_SEM_CONTEUDO = frozenset({"value", "id"})
+
+
+def _sem_propriedades(item: dict) -> bool:
+    """True se o item não declara nenhuma propriedade própria nem @id."""
+    if "@id" in item:
+        return False
+    return not any(k for k in item if not k.startswith("@") and k not in _CHAVES_SEM_CONTEUDO)
+
+
 def mesclar_por_id(items: list[dict]) -> tuple[list[dict], dict[str, dict]]:
     """
     Junta nós que declaram o mesmo @id (no JSON-LD eles são o MESMO objeto,
@@ -283,11 +295,14 @@ def mesclar_por_id(items: list[dict]) -> tuple[list[dict], dict[str, dict]]:
 
     Itens sem nenhuma propriedade além de @type (ex.: o <body itemscope
     itemtype="WebPage"> de muitos temas) são descartados: não dizem nada.
+    O extruct devolve esses itens com o texto da página em "value"; isso não é
+    propriedade, então não conta. Sem esse cuidado, /sobre/ e /contato/ (que
+    usam AboutPage e ContactPage) recebiam erro de WebPage sem name e url.
     """
     indice: dict[str, dict] = {}
     saida: list[dict] = []
     for item in items:
-        if not any(k for k in item if not k.startswith("@")) and "@id" not in item:
+        if _sem_propriedades(item):
             continue
         ident = item.get("@id")
         if not ident:
