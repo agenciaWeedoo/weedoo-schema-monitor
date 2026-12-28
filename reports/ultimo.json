@@ -1,6 +1,6 @@
 {
   "versao_formato": 1,
-  "data": "2026-12-21",
+  "data": "2026-12-28",
   "gerado_por": "WeedooSEOMonitorBot",
   "weedoo": {
     "paginas": [
@@ -20,10 +20,7 @@
           "CreativeWork"
         ],
         "erros": [],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato"
-        ]
+        "avisos": []
       },
       {
         "url": "https://www.weedoo.med.br/blog/",
@@ -38,14 +35,10 @@
           "Person",
           "CollectionPage",
           "BreadcrumbList",
-          "Blog",
           "CreativeWork"
         ],
         "erros": [],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato"
-        ]
+        "avisos": []
       },
       {
         "url": "https://www.weedoo.med.br/nossos-servicos/",
@@ -63,10 +56,7 @@
           "CreativeWork"
         ],
         "erros": [],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato"
-        ]
+        "avisos": []
       },
       {
         "url": "https://www.weedoo.med.br/sobre/",
@@ -79,19 +69,13 @@
           "ProfessionalService",
           "WebSite",
           "Person",
+          "WebPage",
           "AboutPage",
           "BreadcrumbList",
-          "WebPage",
           "CreativeWork"
         ],
-        "erros": [
-          "[WebPage] Campo obrigatório ausente ou vazio: 'name'",
-          "[WebPage] Campo obrigatório ausente ou vazio: 'url'"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato"
-        ]
+        "erros": [],
+        "avisos": []
       },
       {
         "url": "https://www.weedoo.med.br/contato/",
@@ -104,19 +88,13 @@
           "ProfessionalService",
           "WebSite",
           "Person",
+          "WebPage",
           "ContactPage",
           "BreadcrumbList",
-          "WebPage",
           "CreativeWork"
         ],
-        "erros": [
-          "[WebPage] Campo obrigatório ausente ou vazio: 'name'",
-          "[WebPage] Campo obrigatório ausente ou vazio: 'url'"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato"
-        ]
+        "erros": [],
+        "avisos": []
       },
       {
         "url": "https://www.weedoo.med.br/politica-de-privacidade/",
@@ -134,14 +112,11 @@
           "CreativeWork"
         ],
         "erros": [],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato"
-        ]
+        "avisos": []
       },
       {
-        "url": "https://www.weedoo.med.br/blog/guia-do-paciente/canabidiol-serve-para-quais-doencas/",
-        "url_final": "https://www.weedoo.med.br/blog/guia-do-paciente/canabidiol-serve-para-quais-doencas/",
+        "url": "https://www.weedoo.med.br/blog/seo/geo-e-aeo-como-fazer-o-chatgpt-e-o-gemini-recomendarem-o-seu-consultorio/",
+        "url_final": "https://www.weedoo.med.br/blog/seo/geo-e-aeo-como-fazer-o-chatgpt-e-o-gemini-recomendarem-o-seu-consultorio/",
         "tipo_pagina": "artigo",
         "acessivel": true,
         "bloqueio": null,
@@ -150,20 +125,118 @@
           "ProfessionalService",
           "WebSite",
           "Person",
-          "MedicalWebPage",
+          "WebPage",
+          "BlogPosting",
           "FAQPage",
+          "BreadcrumbList",
+          "Blog",
+          "CreativeWork"
+        ],
+        "erros": [],
+        "avisos": []
+      },
+      {
+        "url": "https://www.weedoo.med.br/blog/seo/o-guia-definitivo-da-ciencia-endocanabinoide-para-clinicas-de-alta-performance-etica-mercado-e-visibilidade/",
+        "url_final": "https://www.weedoo.med.br/blog/seo/o-guia-definitivo-da-ciencia-endocanabinoide-para-clinicas-de-alta-performance-etica-mercado-e-visibilidade/",
+        "tipo_pagina": "artigo",
+        "acessivel": true,
+        "bloqueio": null,
+        "tipos": [
+          "Organization",
+          "ProfessionalService",
+          "WebSite",
+          "Person",
+          "WebPage",
           "BlogPosting",
           "BreadcrumbList",
           "Blog",
           "CreativeWork"
         ],
-        "erros": [
-          "[MedicalWebPage] Campo obrigatório ausente ou vazio: 'specialty'",
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
+        "erros": [],
+        "avisos": []
+      },
+      {
+        "url": "https://www.weedoo.med.br/blog/marketing-medico/engenharia-digital-cannabis-medicinal-autoridade-2026/",
+        "url_final": "https://www.weedoo.med.br/blog/marketing-medico/engenharia-digital-cannabis-medicinal-autoridade-2026/",
+        "tipo_pagina": "artigo",
+        "acessivel": true,
+        "bloqueio": null,
+        "tipos": [
+          "Organization",
+          "ProfessionalService",
+          "WebSite",
+          "Person",
+          "WebPage",
+          "Article",
+          "FAQPage",
+          "BreadcrumbList",
+          "Blog",
+          "CreativeWork"
         ],
+        "erros": [],
+        "avisos": []
+      },
+      {
+        "url": "https://www.weedoo.med.br/blog/seo/ciencia-da-visibilidade-seo-de-alta-performance-inteligencia-de-dados-para-mercado-de-cannabis/",
+        "url_final": "https://www.weedoo.med.br/blog/seo/ciencia-da-visibilidade-seo-de-alta-performance-inteligencia-de-dados-para-mercado-de-cannabis/",
+        "tipo_pagina": "artigo",
+        "acessivel": true,
+        "bloqueio": null,
+        "tipos": [
+          "Organization",
+          "ProfessionalService",
+          "WebSite",
+          "Person",
+          "WebPage",
+          "BlogPosting",
+          "FAQPage",
+          "BreadcrumbList",
+          "Blog",
+          "CreativeWork"
+        ],
+        "erros": [],
+        "avisos": []
+      },
+      {
+        "url": "https://www.weedoo.med.br/blog/seo/seo-onpage/seo-on-page-historia/",
+        "url_final": "https://www.weedoo.med.br/blog/seo/seo-onpage/seo-on-page-historia/",
+        "tipo_pagina": "artigo",
+        "acessivel": true,
+        "bloqueio": null,
+        "tipos": [
+          "Organization",
+          "ProfessionalService",
+          "WebSite",
+          "Person",
+          "WebPage",
+          "BlogPosting",
+          "FAQPage",
+          "BreadcrumbList",
+          "Blog",
+          "CreativeWork"
+        ],
+        "erros": [],
+        "avisos": []
+      },
+      {
+        "url": "https://www.weedoo.med.br/blog/marketing-medico/regulacao-cannabis-2026-comunicacao-consultorio/",
+        "url_final": "https://www.weedoo.med.br/blog/marketing-medico/regulacao-cannabis-2026-comunicacao-consultorio/",
+        "tipo_pagina": "artigo",
+        "acessivel": true,
+        "bloqueio": null,
+        "tipos": [
+          "Organization",
+          "ProfessionalService",
+          "WebSite",
+          "Person",
+          "WebPage",
+          "BlogPosting",
+          "BreadcrumbList",
+          "Blog",
+          "CreativeWork"
+        ],
+        "erros": [],
         "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
           "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
           "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
         ]
@@ -187,74 +260,15 @@
           "Blog",
           "CreativeWork"
         ],
-        "erros": [
-          "[Article] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
+        "erros": [],
         "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato"
+          "[MedicalWebPage] MedicalWebPage.reviewedBy ausente — essencial para E-E-A-T em conteúdo de saúde (YMYL)",
+          "[MedicalWebPage] MedicalWebPage.lastReviewed ausente — data da última revisão médica aumenta confiabilidade"
         ]
       },
       {
-        "url": "https://www.weedoo.med.br/blog/seo/seo-onpage/seo-on-page-historia/",
-        "url_final": "https://www.weedoo.med.br/blog/seo/seo-onpage/seo-on-page-historia/",
-        "tipo_pagina": "artigo",
-        "acessivel": true,
-        "bloqueio": null,
-        "tipos": [
-          "Organization",
-          "ProfessionalService",
-          "WebSite",
-          "Person",
-          "WebPage",
-          "BlogPosting",
-          "FAQPage",
-          "BreadcrumbList",
-          "Blog",
-          "CreativeWork"
-        ],
-        "erros": [
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'articleSection' ausente — ajuda o Google a categorizar o conteúdo"
-        ]
-      },
-      {
-        "url": "https://www.weedoo.med.br/blog/marketing-medico/engenharia-digital-cannabis-medicinal-autoridade-2026/",
-        "url_final": "https://www.weedoo.med.br/blog/marketing-medico/engenharia-digital-cannabis-medicinal-autoridade-2026/",
-        "tipo_pagina": "artigo",
-        "acessivel": true,
-        "bloqueio": null,
-        "tipos": [
-          "Organization",
-          "ProfessionalService",
-          "WebSite",
-          "Person",
-          "WebPage",
-          "Article",
-          "FAQPage",
-          "BreadcrumbList",
-          "Blog",
-          "CreativeWork"
-        ],
-        "erros": [
-          "[Article] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[Article] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[Article] Campo 'articleSection' ausente — ajuda o Google a categorizar o conteúdo",
-          "[Article] Campo 'keywords' ausente — importante para relevância temática"
-        ]
-      },
-      {
-        "url": "https://www.weedoo.med.br/blog/guia-do-paciente/dentista-pode-prescrever-cannabis-rdc-1015-2026/",
-        "url_final": "https://www.weedoo.med.br/blog/guia-do-paciente/dentista-pode-prescrever-cannabis-rdc-1015-2026/",
+        "url": "https://www.weedoo.med.br/blog/guia-do-paciente/cannabis-medicinal-quanto-custa-o-tratamento-em-2026/",
+        "url_final": "https://www.weedoo.med.br/blog/guia-do-paciente/cannabis-medicinal-quanto-custa-o-tratamento-em-2026/",
         "tipo_pagina": "artigo",
         "acessivel": true,
         "bloqueio": null,
@@ -264,54 +278,16 @@
           "WebSite",
           "Person",
           "MedicalWebPage",
-          "Article",
           "BlogPosting",
           "FAQPage",
           "BreadcrumbList",
           "Blog",
           "CreativeWork"
         ],
-        "erros": [
-          "[MedicalWebPage] Campo obrigatório ausente ou vazio: 'specialty'",
-          "[Article] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']",
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
+        "erros": [],
         "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[Article] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[Article] Campo 'articleSection' ausente — ajuda o Google a categorizar o conteúdo",
-          "[Article] Campo 'keywords' ausente — importante para relevância temática",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'articleSection' ausente — ajuda o Google a categorizar o conteúdo",
-          "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
-        ]
-      },
-      {
-        "url": "https://www.weedoo.med.br/blog/seo/o-guia-definitivo-da-ciencia-endocanabinoide-para-clinicas-de-alta-performance-etica-mercado-e-visibilidade/",
-        "url_final": "https://www.weedoo.med.br/blog/seo/o-guia-definitivo-da-ciencia-endocanabinoide-para-clinicas-de-alta-performance-etica-mercado-e-visibilidade/",
-        "tipo_pagina": "artigo",
-        "acessivel": true,
-        "bloqueio": null,
-        "tipos": [
-          "Organization",
-          "ProfessionalService",
-          "WebSite",
-          "Person",
-          "WebPage",
-          "BlogPosting",
-          "BreadcrumbList",
-          "Blog",
-          "CreativeWork"
-        ],
-        "erros": [
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
+          "[MedicalWebPage] MedicalWebPage.reviewedBy ausente — essencial para E-E-A-T em conteúdo de saúde (YMYL)",
+          "[MedicalWebPage] MedicalWebPage.lastReviewed ausente — data da última revisão médica aumenta confiabilidade"
         ]
       },
       {
@@ -329,19 +305,12 @@
           "Article",
           "FAQPage",
           "BreadcrumbList",
-          "Blog",
           "CreativeWork"
         ],
-        "erros": [
-          "[MedicalWebPage] Campo obrigatório ausente ou vazio: 'specialty'",
-          "[Article] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
+        "erros": [],
         "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[Article] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[Article] Campo 'articleSection' ausente — ajuda o Google a categorizar o conteúdo",
-          "[Article] Campo 'keywords' ausente — importante para relevância temática"
+          "[MedicalWebPage] MedicalWebPage.reviewedBy ausente — essencial para E-E-A-T em conteúdo de saúde (YMYL)",
+          "[MedicalWebPage] MedicalWebPage.lastReviewed ausente — data da última revisão médica aumenta confiabilidade"
         ]
       },
       {
@@ -356,21 +325,16 @@
           "WebSite",
           "Person",
           "MedicalWebPage",
-          "FAQPage",
           "BlogPosting",
+          "FAQPage",
           "BreadcrumbList",
           "Blog",
           "CreativeWork"
         ],
-        "erros": [
-          "[MedicalWebPage] Campo obrigatório ausente ou vazio: 'specialty'",
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
+        "erros": [],
         "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
+          "[MedicalWebPage] MedicalWebPage.reviewedBy ausente — essencial para E-E-A-T em conteúdo de saúde (YMYL)",
+          "[MedicalWebPage] MedicalWebPage.lastReviewed ausente — data da última revisão médica aumenta confiabilidade"
         ]
       },
       {
@@ -385,26 +349,21 @@
           "WebSite",
           "Person",
           "MedicalWebPage",
-          "FAQPage",
           "BlogPosting",
+          "FAQPage",
           "BreadcrumbList",
           "Blog",
           "CreativeWork"
         ],
-        "erros": [
-          "[MedicalWebPage] Campo obrigatório ausente ou vazio: 'specialty'",
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
+        "erros": [],
         "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
+          "[MedicalWebPage] MedicalWebPage.reviewedBy ausente — essencial para E-E-A-T em conteúdo de saúde (YMYL)",
+          "[MedicalWebPage] MedicalWebPage.lastReviewed ausente — data da última revisão médica aumenta confiabilidade"
         ]
       },
       {
-        "url": "https://www.weedoo.med.br/blog/guia-do-paciente/maconha-medicinal-vicia/",
-        "url_final": "https://www.weedoo.med.br/blog/guia-do-paciente/maconha-medicinal-vicia/",
+        "url": "https://www.weedoo.med.br/blog/guia-do-paciente/canabidiol-serve-para-quais-doencas/",
+        "url_final": "https://www.weedoo.med.br/blog/guia-do-paciente/canabidiol-serve-para-quais-doencas/",
         "tipo_pagina": "artigo",
         "acessivel": true,
         "bloqueio": null,
@@ -413,22 +372,17 @@
           "ProfessionalService",
           "WebSite",
           "Person",
-          "WebPage",
+          "MedicalWebPage",
           "BlogPosting",
           "FAQPage",
           "BreadcrumbList",
           "Blog",
           "CreativeWork"
         ],
-        "erros": [
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
+        "erros": [],
         "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'articleSection' ausente — ajuda o Google a categorizar o conteúdo",
-          "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
+          "[MedicalWebPage] MedicalWebPage.reviewedBy ausente — essencial para E-E-A-T em conteúdo de saúde (YMYL)",
+          "[MedicalWebPage] MedicalWebPage.lastReviewed ausente — data da última revisão médica aumenta confiabilidade"
         ]
       },
       {
@@ -449,20 +403,33 @@
           "Blog",
           "CreativeWork"
         ],
-        "erros": [
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'articleSection' ausente — ajuda o Google a categorizar o conteúdo",
-          "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
-        ]
+        "erros": [],
+        "avisos": []
       },
       {
-        "url": "https://www.weedoo.med.br/blog/guia-do-paciente/cannabis-medicinal-quanto-custa-o-tratamento-em-2026/",
-        "url_final": "https://www.weedoo.med.br/blog/guia-do-paciente/cannabis-medicinal-quanto-custa-o-tratamento-em-2026/",
+        "url": "https://www.weedoo.med.br/blog/guia-do-paciente/maconha-medicinal-vicia/",
+        "url_final": "https://www.weedoo.med.br/blog/guia-do-paciente/maconha-medicinal-vicia/",
+        "tipo_pagina": "artigo",
+        "acessivel": true,
+        "bloqueio": null,
+        "tipos": [
+          "Organization",
+          "ProfessionalService",
+          "WebSite",
+          "Person",
+          "WebPage",
+          "BlogPosting",
+          "FAQPage",
+          "BreadcrumbList",
+          "Blog",
+          "CreativeWork"
+        ],
+        "erros": [],
+        "avisos": []
+      },
+      {
+        "url": "https://www.weedoo.med.br/blog/guia-do-paciente/dentista-pode-prescrever-cannabis-rdc-1015-2026/",
+        "url_final": "https://www.weedoo.med.br/blog/guia-do-paciente/dentista-pode-prescrever-cannabis-rdc-1015-2026/",
         "tipo_pagina": "artigo",
         "acessivel": true,
         "bloqueio": null,
@@ -472,105 +439,15 @@
           "WebSite",
           "Person",
           "MedicalWebPage",
-          "FAQPage",
-          "BlogPosting",
-          "BreadcrumbList",
-          "Blog",
-          "CreativeWork"
-        ],
-        "erros": [
-          "[MedicalWebPage] Campo obrigatório ausente ou vazio: 'specialty'",
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
-        ]
-      },
-      {
-        "url": "https://www.weedoo.med.br/blog/marketing-medico/ciencia-endocanabinoide-como-a-nova-producao-nacional-e-o-aval-do-stj-blindam-seu-consultorio/",
-        "url_final": "https://www.weedoo.med.br/blog/marketing-medico/ciencia-endocanabinoide-como-a-nova-producao-nacional-e-o-aval-do-stj-blindam-seu-consultorio/",
-        "tipo_pagina": "artigo",
-        "acessivel": true,
-        "bloqueio": null,
-        "tipos": [
-          "Organization",
-          "ProfessionalService",
-          "WebSite",
-          "Person",
-          "WebPage",
-          "BlogPosting",
-          "BreadcrumbList",
-          "Blog",
-          "CreativeWork"
-        ],
-        "erros": [
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
-        ]
-      },
-      {
-        "url": "https://www.weedoo.med.br/blog/seo/geo-e-aeo-como-fazer-o-chatgpt-e-o-gemini-recomendarem-o-seu-consultorio/",
-        "url_final": "https://www.weedoo.med.br/blog/seo/geo-e-aeo-como-fazer-o-chatgpt-e-o-gemini-recomendarem-o-seu-consultorio/",
-        "tipo_pagina": "artigo",
-        "acessivel": true,
-        "bloqueio": null,
-        "tipos": [
-          "Organization",
-          "ProfessionalService",
-          "WebSite",
-          "Person",
-          "WebPage",
-          "FAQPage",
-          "BlogPosting",
-          "BreadcrumbList",
-          "Blog",
-          "CreativeWork"
-        ],
-        "erros": [
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'keywords' ausente — importante para relevância temática"
-        ]
-      },
-      {
-        "url": "https://www.weedoo.med.br/blog/seo/ciencia-da-visibilidade-seo-de-alta-performance-inteligencia-de-dados-para-mercado-de-cannabis/",
-        "url_final": "https://www.weedoo.med.br/blog/seo/ciencia-da-visibilidade-seo-de-alta-performance-inteligencia-de-dados-para-mercado-de-cannabis/",
-        "tipo_pagina": "artigo",
-        "acessivel": true,
-        "bloqueio": null,
-        "tipos": [
-          "Organization",
-          "ProfessionalService",
-          "WebSite",
-          "Person",
-          "WebPage",
+          "Article",
           "BlogPosting",
           "FAQPage",
           "BreadcrumbList",
           "Blog",
           "CreativeWork"
         ],
-        "erros": [
-          "[BlogPosting] Autor 'Carlos Macedo' não encontrado no campo 'author'. Autores presentes: ['Agência Weedoo']"
-        ],
-        "avisos": [
-          "[Organization] Organization.sameAs não inclui o LinkedIn da Weedoo",
-          "[Organization] Organization.telephone ausente — recomendado para SEO local e contato",
-          "[BlogPosting] Campo 'speakable' ausente — melhora acessibilidade e pode favorecer featured snippets de voz",
-          "[BlogPosting] Campo 'articleSection' ausente — ajuda o Google a categorizar o conteúdo"
-        ]
+        "erros": [],
+        "avisos": []
       }
     ],
     "tipos": [
@@ -591,7 +468,7 @@
       "WebPage",
       "WebSite"
     ],
-    "total_erros": 26
+    "total_erros": 0
   },
   "concorrentes": [
     {
@@ -829,7 +706,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://www.cannabisesaude.com.br/como-viajar-com-cannabis-medicinal/",
+          "url": "https://www.cannabisesaude.com.br/minas-gerais-cannabis-sus/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -846,7 +723,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://www.cannabisesaude.com.br/nome-cientifico-maconha/",
+          "url": "https://www.cannabisesaude.com.br/estudos-thc-exilby-dor-cronica/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -863,7 +740,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://www.cannabisesaude.com.br/cbd-para-bruxismo-relato-de-caso/",
+          "url": "https://www.cannabisesaude.com.br/wada-antidoping-cbn-cbg/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -977,9 +854,11 @@
         "Article",
         "BreadcrumbList",
         "CollectionPage",
+        "FAQPage",
         "ImageObject",
         "MedicalScholarlyArticle",
         "Person",
+        "WebApplication",
         "WebPage",
         "WebSite"
       ],
@@ -1010,7 +889,7 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://blog.cannect.life/colunistas/cannabis-medicinal-e-glaucoma/",
+          "url": "https://blog.cannect.life/colunistas/distribuicao-medicos-especialistas-brasil/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
@@ -1027,12 +906,13 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://blog.cannect.life/cannabis-medicinal/canabidiol-no-sus-entre-a-lei-e-o-paciente/",
+          "url": "https://blog.cannect.life/emagrecimento-e-metabolismo/descubra-como-perder-peso-de-maneira-saudavel/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
             "Article",
             "BreadcrumbList",
+            "FAQPage",
             "ImageObject",
             "MedicalScholarlyArticle",
             "Person",
@@ -1044,15 +924,17 @@
           "tem_medical_schema": false
         },
         {
-          "url": "https://blog.cannect.life/colunistas/cannabis-reduz-uso-de-morfina/",
+          "url": "https://blog.cannect.life/emagrecimento-e-metabolismo/como-tratar-obesidade-corretamente/",
           "acessivel": true,
           "bloqueio": null,
           "tipos": [
             "Article",
             "BreadcrumbList",
+            "FAQPage",
             "ImageObject",
             "MedicalScholarlyArticle",
             "Person",
+            "WebApplication",
             "WebPage",
             "WebSite"
           ],
